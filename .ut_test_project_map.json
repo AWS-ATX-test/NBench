@@ -1,0 +1,4 @@
+{
+  "NBench.TestAssembly.Tests": "NBench.TestAssembly",
+  "NBench.Tests": "NBench"
+}
